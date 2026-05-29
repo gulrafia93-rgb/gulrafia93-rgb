@@ -10,8 +10,8 @@ I am a dedicated Computer Science student with a strong passion for web developm
 ### 🛠️ Tech Stack & Skills:
 - **Frontend:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), React.js
 - **Backend & Database:** Node.js, Express.js, MongoDB
-- **Tools & Core:** Git, GitHub, Python, Java, Logic Building
-- **Machine Learning & Core:** Python, TensorFlow, CNN (Image Classification), Streamlit, Java, OOP, DSA
+- **Tools & Core:** Git, GitHub, Python, Java, OOP, DSA,Logic Building
+- **Machine Learning & Core:** Python, TensorFlow, CNN (Image Classification), Streamlit
 
 ### 📫 Connect with me:
 - [LinkedIn](www.linkedin.com/in/rafia-gul-4902b63b7)
